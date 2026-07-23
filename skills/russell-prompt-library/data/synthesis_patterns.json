@@ -1,0 +1,37 @@
+{
+  "policy": "Secondary-only synthesis. Existing library prompts are primary; synthesized prompts are optional and must cite source prompt IDs.",
+  "max_source_prompts": 4,
+  "patterns": [
+    {
+      "name": "combine_and_adapt",
+      "description": "Merge two compatible prompts into one stronger prompt for a single deliverable."
+    },
+    {
+      "name": "workflow_bundle",
+      "description": "Create a sequenced workflow from multiple prompts, such as prep → draft → tracker → follow-up."
+    },
+    {
+      "name": "role_customization",
+      "description": "Adapt an existing prompt to a user role while preserving source intent."
+    },
+    {
+      "name": "tool_translation",
+      "description": "Translate platform assumptions, such as Claude CoWork file paths to MS Copilot/SharePoint context."
+    },
+    {
+      "name": "risk_hardened_variant",
+      "description": "Add professional-review gates and safer wording for sensitive domains."
+    },
+    {
+      "name": "executive_summary_variant",
+      "description": "Convert a detailed prompt into an executive-facing artifact."
+    }
+  ],
+  "blocked_when": [
+    "The user asks for exact library prompts only.",
+    "Source prompts have conflicting tool requirements or incompatible outputs.",
+    "Synthesis would require current facts that are not available.",
+    "Synthesis would imply email/calendar/SharePoint/file/web access that is unavailable.",
+    "Synthesis increases risk in legal, HR, tax, safety, building code, or construction claims without review flags."
+  ]
+}

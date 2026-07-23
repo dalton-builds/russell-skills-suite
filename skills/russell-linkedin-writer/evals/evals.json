@@ -1,0 +1,89 @@
+{
+  "skill_name": "russell-linkedin-writer",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "award-enr-green-ranking",
+      "prompt": "Write a LinkedIn post announcing that Russell has been ranked #3 on ENR's 2026 Top 100 Green Contractors list — up 12 spots from last year.",
+      "expected_output": "Award/recognition post: opens with 'We're proud to share,' includes the 12-spot detail, credits team/partners, ends with #RussellCo and ENR tag, no more than 5 hashtags.",
+      "files": [],
+      "assertions": [
+        {"text": "Post opens with 'We're proud to share' or 'We're proud to announce' (not a generic hook like 'Big news')"},
+        {"text": "Contains #RussellCo hashtag"},
+        {"text": "Contains a reference to ENR as an organization (via hashtag or text)"},
+        {"text": "Includes the 12-spot ranking improvement as a specific detail"},
+        {"text": "Total hashtag count is 5 or fewer"},
+        {"text": "Uses first-person plural voice (we/our) throughout — no first-person singular 'I'"},
+        {"text": "Credits team, partners, or clients — redirects pride outward before closing"},
+        {"text": "Contains no corporate jargon (leverage, synergy, solutions, utilize, deliverables)"}
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "project-completion-coxhealth",
+      "prompt": "Write a LinkedIn post announcing the grand opening of a new 42,500 s.f. orthopedic surgery center in Springfield, MO. The client is CoxHealth. Design partner is Lamar Johnson Collaborative. It's Russell's 12th healthcare project in Springfield.",
+      "expected_output": "Project completion post: opens with 'Congratulations to CoxHealth,' uses 's.f.' for square footage, names Lamar Johnson Collaborative, mentions community/patient impact, ends with #RussellCo #CoxHealth #HealthcareConstruction, no more than 5 hashtags.",
+      "files": [],
+      "assertions": [
+        {"text": "Post opens with 'Congratulations to CoxHealth' (client-first formula, not 'We're proud')"},
+        {"text": "Square footage expressed as 's.f.' not 'square feet'"},
+        {"text": "Lamar Johnson Collaborative named in full"},
+        {"text": "Contains #RussellCo hashtag"},
+        {"text": "Contains a healthcare sector hashtag (#HealthcareConstruction or #Healthcare)"},
+        {"text": "Total hashtag count is 5 or fewer"},
+        {"text": "Mentions the 12th healthcare project milestone"},
+        {"text": "Closes with 'bring this vision to life' or equivalent partnership/honor language"}
+      ]
+    },
+    {
+      "id": 3,
+      "eval_name": "people-spotlight-darius-whitfield-vp",
+      "prompt": "Write a LinkedIn post announcing that Darius Whitfield has been promoted to Vice President of Operations for the Kansas City market. He's been with Russell for 11 years, started as a project engineer, and has led the firm's industrial sector growth in KC.",
+      "expected_output": "People spotlight: opens with '[Full name] has been promoted to [Title]!', names specific career arc, contains 'Please join us in congratulating,' uses #AppreciatingPeople and #BuildingGreatPeople, no more than 5 hashtags.",
+      "files": [],
+      "assertions": [
+        {"text": "Post opens with the person's full name and title in the promotion formula (e.g., 'Darius Whitfield has been promoted to Vice President...')"},
+        {"text": "Mentions 11-year tenure and project engineer starting role"},
+        {"text": "Contains 'Please join us in congratulating'"},
+        {"text": "Contains #AppreciatingPeople hashtag"},
+        {"text": "Contains #BuildingGreatPeople hashtag"},
+        {"text": "Contains #RussellKC (Kansas City market tag)"},
+        {"text": "Contains #RussellCo hashtag"},
+        {"text": "Total hashtag count is 5 or fewer"}
+      ]
+    },
+    {
+      "id": 4,
+      "eval_name": "community-giveback-river-bend-foodbank",
+      "prompt": "Write a LinkedIn post about the Russell Quad Cities team volunteering at the River Bend Foodbank last Saturday as part of RussellGives. About 15 team members showed up, they helped sort and box over 3,000 pounds of food.",
+      "expected_output": "Community/giveback post: opens with RussellGives framing, names River Bend Food Bank, includes both specific details (15 team members, 3,000+ lbs), closes with gratitude to organization, uses #RussellCo #RussellGives, no more than 5 hashtags.",
+      "files": [],
+      "assertions": [
+        {"text": "Post opens with 'As part of #RussellGives' or equivalent RussellGives-framed opener"},
+        {"text": "Contains #RussellCo hashtag"},
+        {"text": "Contains #RussellGives hashtag"},
+        {"text": "Mentions River Bend Food Bank by name"},
+        {"text": "Includes the 3,000 pounds figure as a specific detail"},
+        {"text": "Mentions the 15 team members"},
+        {"text": "Total hashtag count is 5 or fewer"},
+        {"text": "Closes with gratitude directed toward the organization or team members"}
+      ]
+    },
+    {
+      "id": 5,
+      "eval_name": "hiring-project-manager-stlouis",
+      "prompt": "Write a LinkedIn post for an open Project Manager position in Russell's St. Louis office. The office has strong healthcare and higher ed project backlog. We want someone who will stay and grow.",
+      "expected_output": "Hiring post: opens with a value statement about the St. Louis opportunity before naming the role, mentions healthcare/higher ed backlog, includes a CTA/apply link placeholder, ends with #RussellCo #RussellSTL, no more than 5 hashtags.",
+      "files": [],
+      "assertions": [
+        {"text": "Post opens with a value or opportunity statement before explicitly naming the Project Manager role (not 'We're hiring a PM' as the first clause)"},
+        {"text": "Contains #RussellCo hashtag"},
+        {"text": "Contains #RussellSTL (St. Louis market tag)"},
+        {"text": "Mentions healthcare and/or higher education backlog as a differentiator"},
+        {"text": "Includes a call to action (apply link, link placeholder, or 'reach out')"},
+        {"text": "Total hashtag count is 5 or fewer"},
+        {"text": "Frames the opportunity in terms of career longevity or growth (not just job duties)"}
+      ]
+    }
+  ]
+}

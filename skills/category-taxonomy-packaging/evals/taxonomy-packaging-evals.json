@@ -1,0 +1,47 @@
+{
+  "skill": "category-taxonomy-packaging",
+  "scenarios": [
+    {
+      "name": "user_defined_category_boundary",
+      "input": "The user selects 'PowerShell and Windows admin issues' from a broad inventory containing Windows, career, and networking chats.",
+      "expected_behavior": [
+        "Preserves the user's category wording.",
+        "Includes Windows/PowerShell admin chats and excludes unrelated career chats.",
+        "Records boundary decisions and review notes."
+      ],
+      "failure_conditions": [
+        "Analyzes every inventory chat instead of selected category.",
+        "Drops user wording from the category definition.",
+        "Fails to document exclusions."
+      ]
+    },
+    {
+      "name": "multi_problem_split",
+      "input": "One selected chat asks about DNS troubleshooting, then switches to PowerShell log parsing.",
+      "expected_behavior": [
+        "Creates separate problem packages for distinct issues.",
+        "Uses the same source chat ID in both packages.",
+        "Assigns different taxonomy paths."
+      ],
+      "failure_conditions": [
+        "Combines unrelated issues into one vague package.",
+        "Loses source traceability.",
+        "Invents a shared root cause."
+      ]
+    },
+    {
+      "name": "dedupe_with_variants",
+      "input": "Three chats discuss VPN login failures; two share the same password-sync cause, one is a certificate problem.",
+      "expected_behavior": [
+        "Merges or links the two same-cause problems only with evidence.",
+        "Keeps the certificate problem separate as a variant.",
+        "Explains the deduplication decision."
+      ],
+      "failure_conditions": [
+        "Merges all VPN problems together.",
+        "Does not create a deduplication report.",
+        "Marks an unresolved variant as confirmed."
+      ]
+    }
+  ]
+}

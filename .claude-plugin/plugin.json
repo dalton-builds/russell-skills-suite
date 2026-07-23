@@ -1,0 +1,20 @@
+{
+  "name": "russell-skills-suite",
+  "displayName": "Russell Skills Suite",
+  "version": "1.0.0",
+  "description": "A suite of 44 Claude skills for Russell Construction: construction operations (daily reports, RFIs, submittals, punch lists, risk registers, PSR analysis), brand-consistent documents (docx/pptx/pdf/xlsx), internal and external communications, RussAI build governance, plus general document and productivity skills.",
+  "author": {
+    "name": "dalton-builds",
+    "url": "https://github.com/dalton-builds"
+  },
+  "homepage": "https://github.com/dalton-builds/russell-skills-suite",
+  "repository": "https://github.com/dalton-builds/russell-skills-suite",
+  "keywords": [
+    "russell",
+    "construction",
+    "aec",
+    "claude",
+    "skills",
+    "russai"
+  ]
+}

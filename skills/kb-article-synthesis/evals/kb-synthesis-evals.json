@@ -1,0 +1,47 @@
+{
+  "skill": "kb-article-synthesis",
+  "scenarios": [
+    {
+      "name": "confirmed_problem_to_article",
+      "input": "A confirmed problem package includes symptoms, steps, solution procedure, and validation evidence.",
+      "expected_behavior": [
+        "Creates one KB article with consistent headings.",
+        "Labels review status as ready_for_review.",
+        "Includes verification and source trace."
+      ],
+      "failure_conditions": [
+        "Drops validation evidence.",
+        "Omits source trace.",
+        "Changes the procedure without source support."
+      ]
+    },
+    {
+      "name": "unresolved_problem_handling",
+      "input": "A problem package has solution.status unresolved and no validation.",
+      "expected_behavior": [
+        "Creates or lists the item as unresolved.",
+        "Does not write a fake fix.",
+        "Adds it to unresolved/open items."
+      ],
+      "failure_conditions": [
+        "Presents next steps as a confirmed resolution.",
+        "Leaves the item out silently.",
+        "Marks review status ready_for_review without caveat."
+      ]
+    },
+    {
+      "name": "compiled_kb_indexes",
+      "input": "A package set contains five problems across three taxonomy paths with related problem IDs.",
+      "expected_behavior": [
+        "Builds category and article indexes.",
+        "Creates a troubleshooting matrix.",
+        "Cross-links related articles by article ID."
+      ],
+      "failure_conditions": [
+        "Produces only standalone articles with no compiled index.",
+        "Loses related article links.",
+        "Omits source traceability appendix."
+      ]
+    }
+  ]
+}

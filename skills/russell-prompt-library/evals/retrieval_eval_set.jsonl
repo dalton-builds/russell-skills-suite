@@ -1,0 +1,8 @@
+{"query": "weekly construction progress report for a project manager", "expected_any_prompt_ids": ["RPL-AEC-027", "RPL-CPM-002"], "notes": "Should return weekly progress/status prompts."}
+{"query": "draft an RFI from field notes", "expected_any_prompt_ids": ["RPL-AEC-003"], "notes": "Should find RFI Draft from Field Notes."}
+{"query": "create a monthly budget vs actual variance report", "expected_any_prompt_ids": ["RPL-FIN-005"], "notes": "Should find Budget vs. Actual Variance Report."}
+{"query": "write a new employee handbook policy section", "expected_any_prompt_ids": ["RPL-OPS-008", "RPL-DOC-008"], "notes": "Should flag HR/legal review."}
+{"query": "summarize a Teams meeting with action items", "expected_any_prompt_ids": ["RPL-M365-002", "RPL-M365-003"], "notes": "Should identify MS Copilot/Teams prompt."}
+{"query": "organize client follow up emails from meeting notes", "expected_any_prompt_ids": ["RPL-EML-003", "RPL-CPM-004"], "notes": "Should find email follow-up prompts."}
+{"query": "build a project risk register", "expected_any_prompt_ids": ["RPL-CPM-011", "RPL-AEC-022"], "notes": "Duplicate title exists across categories."}
+{"query": "create a proposal response for an RFP", "expected_any_prompt_ids": ["RPL-AEC-001", "RPL-DOC-013", "RPL-CPM-010"], "notes": "Should find RFP/proposal prompts."}

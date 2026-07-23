@@ -1,0 +1,19 @@
+{
+  "name": "russell-skills-suite",
+  "description": "Russell Construction Claude skills suite.",
+  "owner": {
+    "name": "dalton-builds"
+  },
+  "plugins": [
+    {
+      "name": "russell-skills-suite",
+      "source": "./",
+      "displayName": "Russell Skills Suite",
+      "description": "44 Claude skills for Russell Construction and general productivity.",
+      "version": "1.0.0",
+      "author": {
+        "name": "dalton-builds"
+      }
+    }
+  ]
+}

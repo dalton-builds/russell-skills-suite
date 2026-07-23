@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RELIEF template: the Ambient Footer — office cards with live local-time clocks. Real data only; the no-JS fallback tells the truth instead of faking liveness.">
+<title>Ambient Footer — RELIEF template</title>
+<style>
+  :root {
+    --field: #101113;
+    --field-raised: #1a1b1f;
+    --ink: #efede6;
+    --ink-muted: #99968c;
+    --line: color-mix(in srgb, #efede6 14%, transparent);
+    --accent: #d8a24a;
+    --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --font-interface: system-ui, -apple-system, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --space: 8px;
+    --relief-2: 0 4px 12px rgb(0 0 0 / .30);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--field); color: var(--ink);
+         font-family: var(--font-interface); font-size: 1.0625rem;
+         line-height: 1.65; }
+  h1, h2 { font-family: var(--font-display); font-weight: 500; line-height: 1.15; }
+  h1 { font-size: clamp(2rem, 5vw, 3.4rem); }
+  h1 em { font-style: italic; color: var(--accent); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 1080px; margin-inline: auto;
+          padding-inline: calc(var(--space) * 3); }
+  .intro { padding: calc(var(--space) * 12) 0 calc(var(--space) * 8); }
+  .intro p { max-width: 62ch; color: var(--ink-muted);
+             margin-top: calc(var(--space) * 2); }
+
+  /* ————— ambient office cards ————— */
+  .offices { display: grid; gap: calc(var(--space) * 2);
+             grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+             padding-bottom: calc(var(--space) * 10); }
+  .office {
+    background: var(--field-raised);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--relief-2);
+    padding: calc(var(--space) * 3);
+  }
+  .office h2 { font-size: 1.25rem; }
+  .office .clock {
+    font-family: var(--font-mono);
+    font-size: 1.6rem;
+    color: var(--accent);
+    display: block;
+    margin: calc(var(--space) * 1.5) 0 calc(var(--space) * 0.5);
+    font-variant-numeric: tabular-nums;
+  }
+  .office .meta { font-size: 0.875rem; color: var(--ink-muted); }
+  .office .meta span { display: block; }
+
+  footer { border-top: 1px solid var(--line);
+           padding: calc(var(--space) * 5) 0 calc(var(--space) * 10);
+           color: var(--ink-muted); font-size: 0.875rem; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="intro wrap">
+    <h1>Presence, rendered as <em>data</em></h1>
+    <p>Each card shows the office's real local time, computed from the
+      visitor's own clock and the IANA zone database — the honest-ambience
+      contract. Without JavaScript, the card states the UTC offset instead of
+      pretending: a truthful fallback, never a frozen fake clock. The tick is
+      once per minute, aligned to the minute boundary. This is a footer
+      pattern; it ships attached to whatever page precedes it.</p>
+  </header>
+
+  <section class="offices wrap" aria-label="Offices and local times">
+    <article class="office">
+      <h2>Dubai</h2>
+      <span class="clock" data-ambient="localtime" data-tz="Asia/Dubai">UTC+4</span>
+      <p class="meta"><span>HQ · 25.20°N 55.27°E</span>
+        <a href="mailto:hello@example.com">hello@example.com</a></p>
+    </article>
+    <article class="office">
+      <h2>Miami</h2>
+      <span class="clock" data-ambient="localtime" data-tz="America/New_York">UTC−5/−4</span>
+      <p class="meta"><span>Studio · 25.76°N 80.19°W</span>
+        <a href="tel:+13050000000">+1 305 000 0000</a></p>
+    </article>
+    <article class="office">
+      <h2>Bristol</h2>
+      <span class="clock" data-ambient="localtime" data-tz="Europe/London">UTC+0/+1</span>
+      <p class="meta"><span>Lab · 51.45°N 2.59°W</span>
+        <a href="mailto:lab@example.com">lab@example.com</a></p>
+    </article>
+    <article class="office">
+      <h2>Kyiv</h2>
+      <span class="clock" data-ambient="localtime" data-tz="Europe/Kyiv">UTC+2/+3</span>
+      <p class="meta"><span>Studio · 50.45°N 30.52°E</span>
+        <a href="mailto:kyiv@example.com">kyiv@example.com</a></p>
+    </article>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>Ambient Footer v0.1 · RELIEF S0/S1 template · verb: tick · all data
+        real by law (dead ambience is an anti-pattern)</p>
+    </div>
+  </footer>
+</main>
+
+<script>
+  /* Ambient tick (verb: tick). Real times from the client clock via
+     Intl.DateTimeFormat + IANA zones. Updates on the minute boundary; the
+     screen-reader label carries the city context. ~0.5KB. */
+  (function () {
+    "use strict";
+    var clocks = document.querySelectorAll('[data-ambient="localtime"]');
+    if (!clocks.length || !window.Intl || !Intl.DateTimeFormat) return;
+    function render() {
+      var now = new Date();
+      clocks.forEach(function (el) {
+        try {
+          el.textContent = new Intl.DateTimeFormat("en-GB", {
+            hour: "2-digit", minute: "2-digit",
+            timeZone: el.dataset.tz
+          }).format(now);
+          el.setAttribute("aria-label",
+            "Local time " + el.textContent);
+        } catch (e) { /* unknown zone: the UTC-offset fallback stands */ }
+      });
+      setTimeout(render, 60000 - (Date.now() % 60000) + 50);
+    }
+    render();
+  })();
+</script>
+</body>
+</html>

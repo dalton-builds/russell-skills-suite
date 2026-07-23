@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RELIEF template: the Plate Stack — an aperture-parallax hero built from layered plates mapped to the relief scale. Pure CSS, zero JavaScript.">
+<title>Plate Stack hero — RELIEF template</title>
+<style>
+  /* ————— tokens (RELIEF S0 · basalt/bronze instance) ————— */
+  :root {
+    --field: #101113;
+    --field-raised: #1a1b1f;
+    --ink: #efede6;
+    --ink-muted: #99968c;
+    --line: color-mix(in srgb, #efede6 14%, transparent);
+    --accent: #d8a24a;
+    --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --font-interface: system-ui, -apple-system, sans-serif;
+    --space: 8px;
+    --measure: 62ch;
+    /* relief scale (S1): each plate binds to exactly one level */
+    --relief-1: 0 1px 2px rgb(0 0 0 / .25);
+    --relief-2: 0 4px 12px rgb(0 0 0 / .30);
+    --relief-3: 0 12px 32px rgb(0 0 0 / .38);
+  }
+
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--field);
+    color: var(--ink);
+    font-family: var(--font-interface);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  h1 { font-family: var(--font-display); font-weight: 500;
+       font-size: clamp(2.4rem, 6.5vw, 4.6rem); line-height: 1.1;
+       letter-spacing: -0.015em; }
+  h1 em { font-style: italic; color: var(--accent); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 1080px; margin-inline: auto;
+          padding-inline: calc(var(--space) * 3); }
+
+  /* ————— the plate stack ————— 
+     Four plates, four relief levels. Depth is carved from stacked flat
+     material — no 3D engine, no JS. The aperture (a workshop window) frames
+     the scene; content sits proud of it at R3. */
+  .stack {
+    position: relative;
+    min-height: 92vh;
+    display: grid;
+    align-items: end;
+    overflow: clip;
+  }
+  .plate { position: absolute; inset: 0; }
+  .plate svg { width: 100%; height: 100%; display: block; }
+  .plate--sky    { z-index: 1; }                          /* R0 carved  */
+  .plate--ridge  { z-index: 2; filter: drop-shadow(var(--relief-1)); } /* R1 */
+  .plate--slab   { z-index: 3; filter: drop-shadow(var(--relief-2)); } /* R2 */
+  .plate--frame  { z-index: 4; }                          /* aperture   */
+  .stack-content {                                        /* R3 proud   */
+    position: relative;
+    z-index: 5;
+    padding: 0 0 10vh;
+    max-width: 30ch;
+    text-wrap: balance;
+  }
+  .stack-content .card {
+    background: color-mix(in srgb, var(--field-raised) 88%, transparent);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--relief-3);
+    padding: calc(var(--space) * 4);
+    backdrop-filter: blur(6px);
+  }
+  .kicker { font-size: 0.8125rem; letter-spacing: 0.14em;
+            text-transform: uppercase; color: var(--accent);
+            margin-bottom: calc(var(--space) * 2); }
+  .stack-content p { color: var(--ink-muted); margin-top: calc(var(--space) * 2); }
+
+  /* ————— native parallax (S2, verb: scrub) —————
+     Authored default is the flat composite: correct with no JS and no
+     support. Where scroll timelines exist and motion is welcome, plates
+     drift at depth-proportional rates as the stack scrolls out of view. */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) and (pointer: fine) {
+      .plate--sky   { animation: drift linear both; animation-timeline: view();
+                      animation-range: exit 0% exit 100%; --drift: -2vh; }
+      .plate--ridge { animation: drift linear both; animation-timeline: view();
+                      animation-range: exit 0% exit 100%; --drift: -6vh; }
+      .plate--slab  { animation: drift linear both; animation-timeline: view();
+                      animation-range: exit 0% exit 100%; --drift: -12vh; }
+      @keyframes drift { to { translate: 0 var(--drift); } }
+    }
+  }
+
+  /* prose section proves the hero yields to a normal document */
+  .prose-section { padding: calc(var(--space) * 10) 0;
+                   border-top: 1px solid var(--line); }
+  .prose { max-width: var(--measure); }
+  .prose + .prose { margin-top: calc(var(--space) * 2); }
+  footer { padding: calc(var(--space) * 6) 0 calc(var(--space) * 10);
+           color: var(--ink-muted); font-size: 0.9rem; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="stack" aria-label="Quarry scene through the workshop window">
+    <!-- R0 · sky plate -->
+    <div class="plate plate--sky" aria-hidden="true">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="presentation">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#191b20"/>
+            <stop offset="0.7" stop-color="#101113"/>
+          </linearGradient>
+        </defs>
+        <rect width="1200" height="800" fill="url(#sky)"/>
+        <circle cx="880" cy="180" r="46" fill="#d8a24a" opacity="0.22"/>
+      </svg>
+    </div>
+    <!-- R1 · far ridge plate -->
+    <div class="plate plate--ridge" aria-hidden="true">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="presentation">
+        <path d="M0 520 L220 400 L430 480 L640 370 L880 470 L1080 410 L1200 460 V800 H0 Z"
+              fill="#16171b"/>
+      </svg>
+    </div>
+    <!-- R2 · near slab plate -->
+    <div class="plate plate--slab" aria-hidden="true">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="presentation">
+        <path d="M0 640 L260 560 L520 620 L820 540 L1200 610 V800 H0 Z" fill="#1e2025"/>
+        <path d="M300 596 l150 -34 12 26 -150 34 Z" fill="#26282e"/>
+        <path d="M700 570 l120 -22 10 22 -120 22 Z" fill="#0c0d0f"/>
+      </svg>
+    </div>
+    <!-- aperture · window frame plate -->
+    <div class="plate plate--frame" aria-hidden="true">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="presentation">
+        <path d="M0 0 H1200 V800 H0 Z M70 60 H1130 V740 H70 Z" fill="#0a0b0c" fill-rule="evenodd"/>
+        <rect x="70" y="60" width="1060" height="680" fill="none"
+              stroke="#26282e" stroke-width="10"/>
+        <rect x="594" y="60" width="12" height="680" fill="#0a0b0c"/>
+      </svg>
+    </div>
+    <!-- R3 · content, proud of the aperture -->
+    <div class="stack-content wrap">
+      <div class="card">
+        <p class="kicker">RELIEF · Plate Stack template</p>
+        <h1>Depth from <em>flat</em> material</h1>
+        <p>Four plates, four relief levels, one window. No 3D engine, no
+          JavaScript — the parallax is native CSS, and without it you simply
+          get the finished composite.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="prose-section wrap">
+    <p class="prose">The stack yields to a normal document. Each plate binds to
+      exactly one level of the relief scale — sky carved to R0, ridge at R1,
+      slab at R2, and the content card proud at R3 — so the hero's hierarchy
+      is the same system the rest of the page uses.</p>
+    <p class="prose">Swap the inline SVG plates for photographic exports
+      (background, midground, subject, aperture) to reproduce the layered-still
+      technique from the Phase 2 field study. Keep text out of the drifting
+      plates: content rides above the stack, never inside it.</p>
+  </section>
+
+  <footer class="wrap">
+    <p>Plate Stack v0.1 · RELIEF S1/S2 template · pure CSS · the composite is
+      the authored default</p>
+  </footer>
+</main>
+</body>
+</html>

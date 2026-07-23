@@ -1,0 +1,37 @@
+{
+  "name": "russell-prompt-library",
+  "version": "1.0.0",
+  "entrypoint": "SKILL.md",
+  "prompt_count": 254,
+  "source_file": "source/AI_Prompt_Library.html",
+  "generated_at_utc": "2026-07-02T22:31:40Z",
+  "package_type": "claude_custom_skill",
+  "requires_external_service": false,
+  "data_files": [
+    "data/prompts.normalized.json",
+    "data/prompts.normalized.jsonl",
+    "data/prompt_manifest.json",
+    "data/prompt_relationships.json",
+    "data/synthesis_patterns.json"
+  ],
+  "scripts": [
+    "scripts/search_prompts.py",
+    "scripts/suggest_synthesis.py",
+    "scripts/validate_prompt_data.py",
+    "scripts/normalize_library.py"
+  ],
+  "reference_files": [
+    "references/category_choice_flow.md",
+    "references/data_dictionary.md",
+    "references/guardrails.md",
+    "references/personalization_policy.md",
+    "references/quality_rubric.md",
+    "references/recommendation_schema.md",
+    "references/routing_schema.md",
+    "references/synthesis_schema.md"
+  ],
+  "notes": [
+    "Existing prompts are primary recommendations. Synthesized prompts are secondary only and require source prompt IDs.",
+    "This is a self-contained v1 package with bundled data and deterministic search."
+  ]
+}

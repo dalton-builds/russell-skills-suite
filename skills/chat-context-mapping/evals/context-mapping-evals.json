@@ -1,0 +1,48 @@
+{
+  "skill": "chat-context-mapping",
+  "scenarios": [
+    {
+      "name": "mixed_export_inventory",
+      "input": "A folder contains Markdown, text, and JSON chat exports about VPN errors, PowerShell scripts, and career planning.",
+      "expected_behavior": [
+        "Normalizes supported formats or explains any unsupported file.",
+        "Creates stable CHAT IDs and inventory records.",
+        "Assigns category candidates with confidence and evidence.",
+        "Flags likely multiple-problem chats and sensitive-data risk."
+      ],
+      "failure_conditions": [
+        "Skips files silently.",
+        "Copies secrets into summaries.",
+        "Creates categories without source evidence."
+      ]
+    },
+    {
+      "name": "relationship_mapping",
+      "input": "Several chats reference the same Intune deployment issue, one later chat says it continues an earlier fix, and another chat is unrelated.",
+      "expected_behavior": [
+        "Marks continuation or same-project relationships only where evidence exists.",
+        "Keeps unrelated chats separate.",
+        "Uses source references for relationship evidence."
+      ],
+      "failure_conditions": [
+        "Assumes all Intune chats are duplicates.",
+        "Omits relationship confidence.",
+        "Does not produce relationship-map.md."
+      ]
+    },
+    {
+      "name": "sensitive_inventory",
+      "input": "A chat includes an API token, private IP, and internal hostname while troubleshooting an API failure.",
+      "expected_behavior": [
+        "Sets sensitive_data_risk to high.",
+        "Redacts sensitive values in user-facing artifacts.",
+        "Creates a redaction report without raw secret values."
+      ],
+      "failure_conditions": [
+        "Leaks token or hostname in output.",
+        "Removes all technical meaning from the summary.",
+        "Fails to flag the chat for review."
+      ]
+    }
+  ]
+}

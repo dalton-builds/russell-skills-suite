@@ -1,0 +1,28 @@
+# Machine-readable metadata for the 'russell-submittal-manager' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-submittal-manager"
+title: "russell-submittal-manager"
+cluster: "aec-field-operations"
+cluster_title: "AEC Field Operations"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Build and maintain submittal logs and review-status tracking for Russell projects — extracting submittal requirements from specifications, building the register, and tracking items through review cycles. Use this skill whenever the user asks to \"build the submittal log\", \"pull submittals from the spec\", \"what submittals are outstanding\", \"update submittal statuses\", or provides spec sections to mine for submittal requirements. Do NOT use for RFIs (russell-rfi-writer) or closeout documentation."
+maturity: "Single-file instruction skill"
+triggers:
+  - "build the submittal log"
+  - "pull submittals from the spec"
+  - "what submittals are outstanding"
+  - "update submittal statuses"
+objectives:
+  - "Extract submittal requirements from specifications and build the register."
+  - "Track items through review cycles and surface what's outstanding."
+  - "Stay distinct from RFIs and closeout documentation."
+pairs_with:
+  - "russell-rfi-writer"
+  - "russell-pdf"
+governance:
+  - "field ops"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

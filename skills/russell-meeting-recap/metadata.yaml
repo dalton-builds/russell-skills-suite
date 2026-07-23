@@ -1,0 +1,29 @@
+# Machine-readable metadata for the 'russell-meeting-recap' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-meeting-recap"
+title: "russell-meeting-recap"
+cluster: "aec-field-operations"
+cluster_title: "AEC Field Operations"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Process Russell meeting transcripts and jobsite recordings into structured recaps — Teams transcripts, Plaud site-walk recordings, OAC meetings, workshops, and internal meetings. Use this skill whenever the user asks to \"recap this meeting\", \"summarize the transcript\", \"pull action items from this call\", \"process my Plaud notes\", or provides a transcript/recording output. Produces the Russell recap format: executive takeaway, notes summary, personalized contributions, action-item table with owners and status, and workflow/idea capture. Do NOT use for daily reports (russell-daily-report) or reconstructing past chat history (russell-context-retrieval)."
+maturity: "Single-file instruction skill"
+triggers:
+  - "recap this meeting"
+  - "summarize the transcript"
+  - "pull action items from this call"
+  - "process my Plaud notes"
+objectives:
+  - "Turn Teams transcripts, Plaud recordings, and OAC/workshop notes into recaps."
+  - "Produce the Russell format: executive takeaway, action-item table, workflow capture."
+  - "Stay distinct from daily reports and chat-history reconstruction."
+pairs_with:
+  - "russell-daily-report"
+  - "russell-rfi-writer"
+  - "russell-context-retrieval"
+governance:
+  - "field ops"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

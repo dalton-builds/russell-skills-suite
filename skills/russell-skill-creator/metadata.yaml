@@ -1,0 +1,30 @@
+# Machine-readable metadata for the 'russell-skill-creator' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-skill-creator"
+title: "russell-skill-creator"
+cluster: "engineering-meta-tooling"
+cluster_title: "Engineering & Meta-Tooling"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Create, improve, and package custom Claude skills for Russell Construction following Dalton's established build discipline. Use this skill whenever a new Russell skill is being designed, an existing SKILL.md is being expanded or optimized, or a finished skill needs packaging for the Skills UI. Triggers on \"build a skill\", \"create a skill for\", \"improve this skill\", \"optimize the description\", or \"package this for upload\". Enforces the approval checkpoint before building, the six-cluster taxonomy, non-duplication against the existing stack, brand/governance layering, and ZIP-for-Skills-UI packaging. Do NOT use for running an existing skill — only for authoring and maintaining them."
+maturity: "Single-file instruction skill"
+triggers:
+  - "build a skill"
+  - "create a skill for"
+  - "improve this skill"
+  - "optimize the description"
+  - "package this for upload"
+objectives:
+  - "Author, improve, and package Russell skills with a consistent discipline."
+  - "Enforce the approval checkpoint, six-cluster taxonomy, and non-duplication."
+  - "Layer brand/governance and package one-skill-per-folder for the Skills UI."
+pairs_with:
+  - "prompt-settings-advisor"
+  - "russell-russai-sop-preflight"
+governance:
+  - "approval checkpoint"
+  - "non-duplication"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

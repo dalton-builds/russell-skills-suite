@@ -1,8 +1,8 @@
 {
   "name": "russell-skills-suite",
   "displayName": "Russell Skills Suite",
-  "version": "1.0.0",
-  "description": "A suite of 44 Claude skills for Russell Construction: construction operations (daily reports, RFIs, submittals, punch lists, risk registers, PSR analysis), brand-consistent documents (docx/pptx/pdf/xlsx), internal and external communications, RussAI build governance, plus general document and productivity skills.",
+  "version": "1.1.0",
+  "description": "The packaged Russell Construction Claude Skills suite — 45 skills: 37 curated across 8 clusters (AEC field ops, document generation, comms & brand, RussAI governance, web/immersive frontend, living knowledge, chat-to-KB pipeline, engineering & meta-tooling), each shipping SKILL.md + ABOUT.md + metadata.yaml, plus 8 general document/productivity skills.",
   "author": {
     "name": "dalton-builds",
     "url": "https://github.com/dalton-builds"

@@ -1,0 +1,28 @@
+# Machine-readable metadata for the 'russell-webapp-testing' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-webapp-testing"
+title: "russell-webapp-testing"
+cluster: "web-immersive-frontend"
+cluster_title: "Web & Immersive Frontend"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Test Russell Construction web applications and internal tools with Playwright — UI verification, regression checks, and debugging for AskRuss/AskIT front ends, dashboards, and interactive artifacts before they reach staff. Use this skill when the user wants to \"test this tool\", \"verify the UI works\", \"write Playwright tests\", \"check for regressions\", or validate a Russell web app's behavior. Supports the RussAI validation and red-team stages by proving a tool behaves correctly against expected outputs. Do NOT use for building the app (use russell-web-artifacts) or for testing data correctness in spreadsheets (use russell-xlsx)."
+maturity: "Single-file instruction skill"
+triggers:
+  - "test this tool"
+  - "verify the UI works"
+  - "write Playwright tests"
+  - "check for regressions"
+objectives:
+  - "Verify UI behavior and check for regressions with Playwright."
+  - "Prove a tool behaves correctly against expected outputs before staff use."
+  - "Support the RussAI validation and red-team stages."
+pairs_with:
+  - "russell-web-artifacts"
+  - "russell-red-team-reviewer"
+governance:
+  - "validation gate"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

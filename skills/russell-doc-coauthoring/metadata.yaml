@@ -1,0 +1,28 @@
+# Machine-readable metadata for the 'russell-doc-coauthoring' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-doc-coauthoring"
+title: "russell-doc-coauthoring"
+cluster: "output-document-generation"
+cluster_title: "Output & Document Generation"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Co-author substantial Russell Construction documents through a structured gather → refine → reader-test workflow — SOPs, cross-office playbooks, project engineer playbooks, office procedures manuals, employee handbook sections, scopes of work, and standardized process documents. Use this skill when the user wants to BUILD a document collaboratively over multiple turns (\"help me write our change-event SOP\", \"let's draft the PE playbook\", \"co-author this procedure\"), especially when standardizing a process across the QC, STL, KC, and Springfield offices. Distinct from russell-project-brief (status snapshots) and russell-docx (final formatting). Do NOT use for quick one-shot documents or short emails."
+maturity: "Single-file instruction skill"
+triggers:
+  - "help me write our change-event SOP"
+  - "let's draft the PE playbook"
+  - "co-author this procedure"
+objectives:
+  - "Co-author SOPs, playbooks, manuals, and standardized process documents."
+  - "Run a structured gather -> refine -> reader-test workflow across turns."
+  - "Standardize a process across the QC, STL, KC, and Springfield offices."
+pairs_with:
+  - "russell-docx"
+  - "russell-it-documentation"
+  - "russell-project-brief"
+governance:
+  - "brand"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

@@ -1,0 +1,27 @@
+# Machine-readable metadata for the 'russell-daily-report' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-daily-report"
+title: "russell-daily-report"
+cluster: "aec-field-operations"
+cluster_title: "AEC Field Operations"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Generate daily construction reports for Russell projects from field input — Plaud recordings, walkthrough notes, superintendent voice memos, photos, or typed fragments. Use this skill whenever the user asks to \"write the daily report\", \"turn these site notes into a daily\", \"generate today's construction report\", or provides raw jobsite input meant for the daily log. Produces the standard Russell daily report structure with weather, manpower, work performed, deliveries, issues, and safety observations. Do NOT use for meeting recaps (russell-meeting-recap) or punch lists (russell-punch-list)."
+maturity: "Single-file instruction skill"
+triggers:
+  - "write the daily report"
+  - "turn these site notes into a daily"
+  - "generate today's construction report"
+objectives:
+  - "Generate daily reports from Plaud recordings, notes, voice memos, or photos."
+  - "Produce the standard structure: weather, manpower, work, deliveries, issues, safety."
+  - "Stay distinct from meeting recaps and punch lists."
+pairs_with:
+  - "russell-meeting-recap"
+  - "russell-punch-list"
+governance:
+  - "field ops"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

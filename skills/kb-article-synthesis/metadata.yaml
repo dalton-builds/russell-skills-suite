@@ -1,0 +1,31 @@
+# Machine-readable metadata for the 'kb-article-synthesis' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "kb-article-synthesis"
+title: "kb-article-synthesis"
+cluster: "chat-to-kb-pipeline"
+cluster_title: "Chat-to-KB Pipeline"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Converts source-traced problem packages into reviewable Markdown KB articles and a complete knowledge-base.md with indexes, links, and open items."
+maturity: "Pipeline-grade — references, executable scripts, and an eval set"
+triggers:
+  - "synthesize KB articles"
+  - "build the knowledge base"
+  - "assemble knowledge-base.md"
+objectives:
+  - "Convert source-traced problem packages into reviewable Markdown KB articles."
+  - "Assemble a complete knowledge-base.md with indexes, cross-links, and open items."
+  - "Keep every claim traceable back to its originating source."
+pairs_with:
+  - "chat-context-mapping"
+  - "category-taxonomy-packaging"
+governance:
+  - "redaction / PII screening"
+  - "source traceability"
+  - "human review gate"
+supporting_files:
+  references: 8
+  scripts: 2
+  evals: 1
+skill_file: "SKILL.md"

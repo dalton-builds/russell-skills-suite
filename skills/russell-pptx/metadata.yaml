@@ -1,0 +1,29 @@
+# Machine-readable metadata for the 'russell-pptx' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-pptx"
+title: "russell-pptx"
+cluster: "output-document-generation"
+cluster_title: "Output & Document Generation"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Create, edit, and analyze PowerPoint decks (.pptx / .potx) in Russell Construction's brand for training guides, tool talks, leadership presentations, project reviews, and workshop material. Use this skill whenever a Russell \"deck\", \"slides\", \"presentation\", \"tool talk\", or \"training\" is requested or referenced, when turning a how-to guide or SOP into slides, or when any .pptx / .potx file must be opened, created, or edited. Applies JVR Blue title slides, Aptos typography, Russell logo placement, and the six core values framing automatically. Do NOT use for Word, Excel, or PDF as the primary output."
+maturity: "Single-file instruction skill"
+triggers:
+  - "deck"
+  - "slides"
+  - "presentation"
+  - "tool talk"
+  - "training"
+objectives:
+  - "Create, edit, and analyze branded .pptx / .potx decks."
+  - "Apply JVR Blue title slides, Aptos type, logo placement, and six-core-values framing."
+  - "Turn how-to guides and SOPs into slides."
+pairs_with:
+  - "russell-brand-guidelines"
+  - "russell-docx"
+governance:
+  - "brand"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

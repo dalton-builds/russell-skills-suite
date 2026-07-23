@@ -1,0 +1,29 @@
+# Machine-readable metadata for the 'russell-linkedin-writer' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-linkedin-writer"
+title: "russell-linkedin-writer"
+cluster: "communications-brand"
+cluster_title: "Communications & Brand"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Write LinkedIn posts in Russell Co.'s brand voice. Use this skill any time a Russell LinkedIn post needs to be written, drafted, revised, or improved — for any post type including award announcements, project groundbreakings or completions, people spotlights, promotions, community giveback, hiring posts, project milestones, thought leadership, or culture moments. Invoke this skill whenever the user says things like \"write a LinkedIn post,\" \"draft a post about,\" \"create a social post,\" or \"help me announce [X] on LinkedIn\" in the context of Russell's communications. The skill encodes Russell's specific voice patterns, structural templates, vocabulary rules, hashtag system, and few-shot examples drawn from 159 real Russell posts."
+maturity: "Evaluated single-file skill"
+triggers:
+  - "write a LinkedIn post,"
+  - "draft a post about,"
+  - "create a social post,"
+  - "help me announce [X] on LinkedIn"
+objectives:
+  - "Write and revise LinkedIn posts in Russell's brand voice."
+  - "Encode voice patterns, structural templates, vocabulary and hashtag rules."
+  - "Cover the full range: awards, groundbreakings, spotlights, hiring, culture."
+pairs_with:
+  - "russell-brand-guidelines"
+  - "russell-internal-comms"
+governance:
+  - "brand"
+  - "external comms"
+supporting_files:
+  evals: 1
+skill_file: "SKILL.md"

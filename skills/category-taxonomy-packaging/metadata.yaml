@@ -1,0 +1,30 @@
+# Machine-readable metadata for the 'category-taxonomy-packaging' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "category-taxonomy-packaging"
+title: "category-taxonomy-packaging"
+cluster: "chat-to-kb-pipeline"
+cluster_title: "Chat-to-KB Pipeline"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Analyzes a selected chat category, builds taxonomy, extracts problems/issues, deduplicates them, and packages source-traced resolutions for KB creation."
+maturity: "Pipeline-grade — references, executable scripts, and an eval set"
+triggers:
+  - "build taxonomy for this category"
+  - "package these problems"
+  - "dedupe these issues"
+objectives:
+  - "Build a taxonomy for a selected chat category."
+  - "Extract problems/issues and deduplicate them against each other."
+  - "Package source-traced resolutions ready for KB article synthesis."
+pairs_with:
+  - "chat-context-mapping"
+  - "kb-article-synthesis"
+governance:
+  - "redaction / PII screening"
+  - "source traceability"
+supporting_files:
+  references: 8
+  scripts: 2
+  evals: 1
+skill_file: "SKILL.md"

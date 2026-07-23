@@ -1,0 +1,30 @@
+# Machine-readable metadata for the 'russell-psr-analyzer' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-psr-analyzer"
+title: "russell-psr-analyzer"
+cluster: "aec-field-operations"
+cluster_title: "AEC Field Operations"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Compare Russell PSR (Project Status Report) snapshots and budget exports to identify movement, possible misses, double-counting, and draft the narrative update — the PX-prep workflow. Use this skill whenever the user provides prior and current PSR/budget Excel snapshots and asks to \"compare these PSRs\", \"what moved since last month\", \"check for double-counting\", \"prep my PSR narrative\", or review budget movement between periods. GOVERNANCE-HIGH: financial figures, baseline reconciliation mandatory. Do NOT use for building new budgets or generic spreadsheet work (russell-xlsx)."
+maturity: "Single-file instruction skill"
+triggers:
+  - "compare these PSRs"
+  - "what moved since last month"
+  - "check for double-counting"
+  - "prep my PSR narrative"
+objectives:
+  - "Compare prior and current PSR/budget snapshots for period-over-period movement."
+  - "Flag possible misses and double-counting with mandatory baseline reconciliation."
+  - "Draft the PSR narrative update for PX review."
+pairs_with:
+  - "russell-xlsx"
+  - "russell-aec-risk-register"
+governance:
+  - "governance-HIGH"
+  - "financial figures"
+  - "baseline reconciliation mandatory"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

@@ -1,0 +1,31 @@
+# Machine-readable metadata for the 'russell-internal-comms' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-internal-comms"
+title: "russell-internal-comms"
+cluster: "communications-brand"
+cluster_title: "Communications & Brand"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Write internal communications for Russell Construction — status reports, company newsletters, FAQs, all-staff announcements, project updates, policy roll-outs, and \"One Russell\" cross-office messages. Use this skill whenever the user asks to \"write an internal update\", \"draft a newsletter\", \"announce this to the team/company\", \"put together an FAQ\", or communicate something across the QC, STL, KC, or Springfield offices. Grounded in Russell's 2026 Internal Communications Strategy, the mission \"Building Great People, Relationships, and Communities\", and the six core values. Distinct from russell-linkedin-writer (external/LinkedIn only). Do NOT use for client-facing proposals or external marketing."
+maturity: "Single-file instruction skill"
+triggers:
+  - "One Russell"
+  - "write an internal update"
+  - "draft a newsletter"
+  - "announce this to the team/company"
+  - "put together an FAQ"
+  - "Building Great People, Relationships, and Communities"
+objectives:
+  - "Write internal updates, newsletters, FAQs, announcements, and policy roll-outs."
+  - "Carry the mission and six core values into 'One Russell' cross-office messaging."
+  - "Stay distinct from external/LinkedIn communications."
+pairs_with:
+  - "russell-brand-guidelines"
+  - "russell-linkedin-writer"
+governance:
+  - "brand"
+  - "internal comms"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

@@ -1,0 +1,37 @@
+# Machine-readable metadata for the 'russell-prompt-library' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-prompt-library"
+title: "russell-prompt-library"
+cluster: "communications-brand"
+cluster_title: "Communications & Brand"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Find, recommend, adapt, and safely use prompts from Russell’s AI Prompt Library by use case, role, category, tool, and output type."
+maturity: "Pipeline-grade — references, executable scripts, and an eval set"
+triggers:
+  - "find a prompt for"
+  - "recommend a prompt"
+  - "adapt this prompt"
+objectives:
+  - "Search and rank prompts from the AI Prompt Library deterministically."
+  - "Recommend and adapt prompts by use case, role, category, tool, and output type."
+  - "Enforce guardrails and personalization policy on prompt reuse."
+pairs_with:
+  - "prompt-settings-advisor"
+  - "russell-brand-guidelines"
+governance:
+  - "brand"
+  - "guardrails"
+  - "personalization policy"
+supporting_files:
+  references: 8
+  scripts: 4
+  evals: 3
+  data: 8
+  source: 1
+  top_level_docs:
+    - "BUILD_REPORT.md"
+    - "README.md"
+    - "skill_package_manifest.json"
+skill_file: "SKILL.md"

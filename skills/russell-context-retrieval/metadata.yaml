@@ -1,0 +1,35 @@
+# Machine-readable metadata for the 'russell-context-retrieval' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-context-retrieval"
+title: "russell-context-retrieval"
+cluster: "living-knowledge-context"
+cluster_title: "Living Knowledge & Context"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Pull together everything from past Claude conversations on a topic and synthesize it into a usable deliverable — a meeting brief, status summary, catch-up, or handoff. Use this skill WHENEVER the user asks to \"pull context on\", \"catch me up on\", \"what have we done on/about\", \"summarize our work on\", \"prep me for a meeting about\", \"where do we stand on\", \"remind me about\", or references a project, person, or topic as if Claude should already know the shared history (e.g. \"the AskRuss project\", \"my meeting with Nate\", \"the Ops Brief work\"). Trigger it even when the user does not explicitly say \"search\" — the cue is that answering well requires reconstructing prior work rather than answering from scratch. Built for Dalton's work at Russell Construction (AskRuss, AskIT, Weekly Ops Brief, enterprise AI, migrations) but works for any recurring topic."
+maturity: "Single-file instruction skill"
+triggers:
+  - "pull context on"
+  - "catch me up on"
+  - "what have we done on/about"
+  - "summarize our work on"
+  - "prep me for a meeting about"
+  - "where do we stand on"
+  - "remind me about"
+  - "the AskRuss project"
+  - "my meeting with Nate"
+  - "the Ops Brief work"
+  - "search"
+objectives:
+  - "Reconstruct prior conversational work on a project, person, or topic."
+  - "Synthesize it into a brief, status summary, catch-up, or handoff."
+  - "Trigger on shared-history cues even when the user does not say 'search'."
+pairs_with:
+  - "russell-project-brief"
+  - "russell-project-status-html"
+  - "russell-knowledge-base"
+governance: []
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

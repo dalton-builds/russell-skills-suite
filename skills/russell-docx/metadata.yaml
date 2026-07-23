@@ -1,0 +1,29 @@
+# Machine-readable metadata for the 'russell-docx' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-docx"
+title: "russell-docx"
+cluster: "output-document-generation"
+cluster_title: "Output & Document Generation"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Create, edit, and analyze Word documents (.docx / .dotx) that carry Russell Construction's brand identity automatically. Use this skill whenever a Russell memo, client proposal, bid document, project status report, scope of work, meeting agenda, SOP, or any Word deliverable is created or edited — including requests phrased as \"write a memo\", \"draft a proposal\", \"make a Word doc\", \"put this in a .docx\", or when reorganizing/extracting content from an existing Word file. Triggers on any .docx or .dotx mention in a Russell context, or any formal document intended for internal or client distribution. Applies JVR Blue headings, Aptos typography, Russell tone, and embedded logos without being asked. Do NOT use for PDFs, spreadsheets, or slide decks."
+maturity: "Single-file instruction skill"
+triggers:
+  - "write a memo"
+  - "draft a proposal"
+  - "make a Word doc"
+  - "put this in a .docx"
+objectives:
+  - "Create, edit, and analyze branded .docx / .dotx documents."
+  - "Apply JVR Blue headings, Aptos typography, tone, and embedded logos unprompted."
+  - "Handle any formal Word deliverable for internal or client distribution."
+pairs_with:
+  - "russell-brand-guidelines"
+  - "russell-doc-coauthoring"
+  - "russell-template-builder"
+governance:
+  - "brand"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

@@ -1,0 +1,27 @@
+# Machine-readable metadata for the 'minimal-immersive-html-builder' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "minimal-immersive-html-builder"
+title: "minimal-immersive-html-builder"
+cluster: "web-immersive-frontend"
+cluster_title: "Web & Immersive Frontend"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Use this skill when the user asks Claude to turn provided notes, data, project information, product information, portfolio items, reports, or structured content into a polished standalone HTML document or lightweight interactive web experience using minimalist immersive 3D card organization, spatial card grids, scroll reveals, pointer tilt, editorial spacing, and accessible responsive frontend patterns."
+maturity: "Builder skill — templates plus validation scripts"
+triggers: []
+objectives:
+  - "Turn provided content into a polished standalone immersive HTML document."
+  - "Apply minimalist 3D card grids, scroll reveals, and pointer tilt responsibly."
+  - "Meet the accessibility/performance checklist on every output."
+pairs_with:
+  - "russell-frontend-design"
+  - "relief-engine"
+  - "russell-project-status-html"
+governance: []
+supporting_files:
+  references: 5
+  scripts: 1
+  templates: 5
+  tests: 2
+skill_file: "SKILL.md"

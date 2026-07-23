@@ -1,0 +1,29 @@
+# Machine-readable metadata for the 'russell-aec-risk-register' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-aec-risk-register"
+title: "russell-aec-risk-register"
+cluster: "aec-field-operations"
+cluster_title: "AEC Field Operations"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Build and maintain project risk registers and risk assessment matrices for Russell projects — capturing risks from meetings, field observations, and project reviews into a scored, owner-assigned register suitable for leadership and board-prep packages. Use this skill whenever the user asks to \"build a risk register\", \"score these risks\", \"update the risk matrix\", \"what are the top project risks\", or raises risks needing structured tracking. Do NOT use for safety incident reporting or QC checklists."
+maturity: "Single-file instruction skill"
+triggers:
+  - "build a risk register"
+  - "score these risks"
+  - "update the risk matrix"
+  - "what are the top project risks"
+objectives:
+  - "Capture risks from meetings, field observations, and project reviews."
+  - "Score and assign owners in a register suitable for leadership review."
+  - "Stay distinct from safety incident reporting and QC checklists."
+pairs_with:
+  - "russell-meeting-recap"
+  - "russell-psr-analyzer"
+governance:
+  - "field ops"
+  - "leadership / board-prep"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

@@ -1,0 +1,30 @@
+# Machine-readable metadata for the 'russell-russai-init' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-russai-init"
+title: "russell-russai-init"
+cluster: "russai-governance"
+cluster_title: "RussAI Governance"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Initialize a real RussAI working session by loading state from the scope document instead of from memory. Use this skill WHENEVER a substantive RussAI or SME Agent work session begins, including when the user says \"let's work on RussAI\", \"let's pick up the SME prototype\", \"start a RussAI session\", \"where are we on RussAI\", \"let's get going on the A4 build\", or opens any session that will draft, edit, or validate a RussAI artifact. Trigger it at the top of the session before doing substantive work, even when the user does not explicitly say \"initialize\". The skill reads Section 20 of the scope document, confirms the current phase and active task, confirms the five non-negotiables are in force, and confirms what is blocked or pending an external input. Built for Dalton's RussAI / SME Agent Project at Russell Construction."
+maturity: "Single-file instruction skill"
+triggers:
+  - "let's work on RussAI"
+  - "let's pick up the SME prototype"
+  - "start a RussAI session"
+  - "where are we on RussAI"
+  - "let's get going on the A4 build"
+  - "initialize"
+objectives:
+  - "Load RussAI session state from Section 20 of the scope document."
+  - "Confirm current phase, active task, and what is blocked or pending external input."
+  - "Confirm the five non-negotiables are in force before substantive work begins."
+pairs_with:
+  - "russell-russai-sop-preflight"
+  - "russell-red-team-reviewer"
+governance:
+  - "five RussAI non-negotiables"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

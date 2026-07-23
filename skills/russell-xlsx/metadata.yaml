@@ -1,0 +1,29 @@
+# Machine-readable metadata for the 'russell-xlsx' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-xlsx"
+title: "russell-xlsx"
+cluster: "output-document-generation"
+cluster_title: "Output & Document Generation"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Create, edit, analyze, and clean spreadsheets (.xlsx, .xlsm, .xltx, .csv, .tsv) for Russell Construction work — PSR and budget snapshot comparisons, budget vs. actual variance, AR aging, cash-flow projections, commodity-pricing dashboards, vendor comparison matrices, trackers, and messy-data cleanup. Use this skill whenever a Russell spreadsheet is the primary input or output, including casual references like \"the budget xlsx\", \"compare these two PSR exports\", or \"build a tracker\". Enforces zero formula errors, financial color conventions, and RussAI data governance on any figures that could reach a decision or production. Do NOT use when the deliverable is a Word doc, deck, or PDF."
+maturity: "Single-file instruction skill"
+triggers:
+  - "the budget xlsx"
+  - "compare these two PSR exports"
+  - "build a tracker"
+objectives:
+  - "Create, edit, analyze, and clean .xlsx/.xlsm/.xltx/.csv/.tsv files."
+  - "Enforce zero formula errors and financial color conventions."
+  - "Apply RussAI data governance to any figure that could reach a decision."
+pairs_with:
+  - "russell-brand-guidelines"
+  - "russell-psr-analyzer"
+governance:
+  - "brand"
+  - "data governance"
+  - "zero-formula-error"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

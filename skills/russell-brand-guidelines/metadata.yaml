@@ -1,0 +1,31 @@
+# Machine-readable metadata for the 'russell-brand-guidelines' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-brand-guidelines"
+title: "Russell Brand Guidelines"
+cluster: "communications-brand"
+cluster_title: "Communications & Brand"
+scope: "user (mirrored to the organization skill folder)"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Apply Russell's official brand colors, typography, and formatting standards to any document, memo, presentation, or report. Use this skill whenever creating internal memos, client proposals, project reports, or any other materials that represent Russell. Ensures all outputs are consistent with Russell's visual identity and professional tone."
+maturity: "Asset-backed single-file skill"
+triggers:
+  - "apply Russell branding"
+  - "make this on-brand"
+  - "use Russell brand guidelines"
+objectives:
+  - "Apply Russell's official colors, typography, and formatting to any output."
+  - "Serve as the one brand source that other skills reference, never fork."
+  - "Keep every Russell-representing artifact visually consistent and on-tone."
+pairs_with:
+  - "russell-docx"
+  - "russell-pptx"
+  - "russell-xlsx"
+  - "russell-pdf"
+  - "russell-canvas-design"
+  - "russell-frontend-design"
+governance:
+  - "brand"
+supporting_files:
+  logos: 4
+skill_file: "SKILL.md"

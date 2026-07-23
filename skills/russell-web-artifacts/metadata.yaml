@@ -1,0 +1,27 @@
+# Machine-readable metadata for the 'russell-web-artifacts' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-web-artifacts"
+title: "russell-web-artifacts"
+cluster: "web-immersive-frontend"
+cluster_title: "Web & Immersive Frontend"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Build complex, multi-component interactive web artifacts for Russell Construction using modern frontend tech (React, Tailwind, shadcn/ui) — dashboards, calculators, interactive trackers, internal tools, AskRuss/AskIT front ends, and prompt-library or triage interfaces. Use this skill when the deliverable is a rich interactive claude.ai artifact with multiple components, state, and UI logic — beyond a single static page. Triggers on \"build an interactive tool\", \"make a dashboard\", \"build a React artifact\", or extending an existing Russell artifact. Pairs with russell-frontend-design (aesthetic direction) and minimal-immersive-html-builder (static immersive pages). Do NOT use for simple static HTML or document formatting."
+maturity: "Single-file instruction skill"
+triggers:
+  - "build an interactive tool"
+  - "make a dashboard"
+  - "build a React artifact"
+objectives:
+  - "Build rich interactive claude.ai artifacts with React, Tailwind, and shadcn/ui."
+  - "Deliver multi-component tools with state and UI logic."
+  - "Extend existing Russell artifacts."
+pairs_with:
+  - "russell-frontend-design"
+  - "minimal-immersive-html-builder"
+  - "russell-webapp-testing"
+governance: []
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

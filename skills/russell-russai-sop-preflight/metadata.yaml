@@ -1,0 +1,31 @@
+# Machine-readable metadata for the 'russell-russai-sop-preflight' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-russai-sop-preflight"
+title: "russell-russai-sop-preflight"
+cluster: "russai-governance"
+cluster_title: "RussAI Governance"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Validate a RussAI draft artifact against Nate's SOP before it is considered done or sent to Nate. Use this skill WHENEVER an A2 design doc, a prototype build plan, a tracker, or any RussAI deliverable is about to be finalized, signed off, marked complete, or handed to Nate, including when the user says \"is this ready\", \"can I send this to Nate\", \"check this against the SOP\", \"is this done\", \"pre-flight this\", or \"review this build plan\". Trigger it at the moment an artifact moves from drafting toward done, even when the user does not name the SOP. The skill runs a checklist against the SOP and returns either a pass or a specific list of what is missing. Built for Dalton's RussAI / SME Agent Project at Russell Construction."
+maturity: "Single-file instruction skill"
+triggers:
+  - "is this ready"
+  - "can I send this to Nate"
+  - "check this against the SOP"
+  - "is this done"
+  - "pre-flight this"
+  - "review this build plan"
+objectives:
+  - "Validate a RussAI draft artifact against Nate's SOP."
+  - "Return either a clean pass or a specific list of what is missing."
+  - "Fire at the moment an artifact moves from drafting toward done."
+pairs_with:
+  - "russell-russai-init"
+  - "russell-red-team-reviewer"
+governance:
+  - "five RussAI non-negotiables"
+  - "Nate sign-off"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

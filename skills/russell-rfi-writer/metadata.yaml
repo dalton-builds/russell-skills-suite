@@ -1,0 +1,28 @@
+# Machine-readable metadata for the 'russell-rfi-writer' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-rfi-writer"
+title: "russell-rfi-writer"
+cluster: "aec-field-operations"
+cluster_title: "AEC Field Operations"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Draft RFIs (Requests for Information) from Russell field notes, photos, or described conflicts, and maintain the RFI log. Use this skill whenever the user asks to \"write an RFI\", \"draft an RFI from these notes\", \"log this RFI\", \"what's outstanding in the RFI log\", or describes a drawing conflict, spec ambiguity, or missing information needing designer/engineer response. Produces clear, answerable RFIs with proposed solutions and a disciplined log. Do NOT use for submittals (russell-submittal-manager) or change orders."
+maturity: "Single-file instruction skill"
+triggers:
+  - "write an RFI"
+  - "draft an RFI from these notes"
+  - "log this RFI"
+  - "what's outstanding in the RFI log"
+objectives:
+  - "Draft clear RFIs with proposed solutions from field notes, photos, or conflicts."
+  - "Maintain a disciplined RFI log and surface what's outstanding."
+  - "Stay distinct from submittals and change orders."
+pairs_with:
+  - "russell-submittal-manager"
+  - "russell-meeting-recap"
+governance:
+  - "field ops"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

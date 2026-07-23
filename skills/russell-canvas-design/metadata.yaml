@@ -1,0 +1,28 @@
+# Machine-readable metadata for the 'russell-canvas-design' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-canvas-design"
+title: "russell-canvas-design"
+cluster: "output-document-generation"
+cluster_title: "Output & Document Generation"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Design polished visual artwork — infographics, one-pagers, cover art, data-visualization graphics, and printable handouts — as .png or .pdf for Russell Construction, on-brand and print-ready. Use this skill when the user wants a designed visual asset rather than a document or slide deck: \"make a one-pager\", \"design an infographic\", \"create a handout\", \"turn these stats into a graphic\". Applies Russell's palette, Aptos typography, and logo standards with pixel-level control. Pairs with russell-brand-guidelines. Do NOT use for editable Word/PPT deliverables, interactive web tools, or generative/algorithmic art."
+maturity: "Single-file instruction skill"
+triggers:
+  - "make a one-pager"
+  - "design an infographic"
+  - "create a handout"
+  - "turn these stats into a graphic"
+objectives:
+  - "Design polished visual artwork as .png or .pdf, on-brand and print-ready."
+  - "Apply Russell's palette, Aptos typography, and logo standards precisely."
+  - "Stay distinct from editable docs, web tools, and generative art."
+pairs_with:
+  - "russell-brand-guidelines"
+  - "russell-pdf"
+governance:
+  - "brand"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

@@ -1,0 +1,87 @@
+# Machine-readable manifest for the Russell Claude Skills suite.
+suite: "Russell Claude Skills"
+snapshot_date: "2026-07-23"
+skill_count: 37
+cluster_count: 8
+folder_convention: "one skill per folder under skills/, SKILL.md at root"
+packaging_docs_per_skill:
+  - "ABOUT.md"
+  - "metadata.yaml"
+governance_layers:
+  - "brand: skills producing user-facing output reference russell-brand-guidelines (never forked)"
+  - "russai-non-negotiables: data/automation/production-path skills carry the five non-negotiables + Nate-only production migration"
+  - "redaction: chat-to-KB pipeline centralizes PII/secret redaction before publish"
+clusters:
+  chat-to-kb-pipeline:
+    title: "Chat-to-KB Pipeline"
+    skill_count: 3
+    skills:
+      - "category-taxonomy-packaging"
+      - "chat-context-mapping"
+      - "kb-article-synthesis"
+  living-knowledge-context:
+    title: "Living Knowledge & Context"
+    skill_count: 3
+    skills:
+      - "russell-context-retrieval"
+      - "russell-knowledge-base"
+      - "russell-project-brief"
+  russai-governance:
+    title: "RussAI Governance"
+    skill_count: 3
+    skills:
+      - "russell-red-team-reviewer"
+      - "russell-russai-init"
+      - "russell-russai-sop-preflight"
+  communications-brand:
+    title: "Communications & Brand"
+    skill_count: 4
+    skills:
+      - "russell-brand-guidelines"
+      - "russell-internal-comms"
+      - "russell-linkedin-writer"
+      - "russell-prompt-library"
+  engineering-meta-tooling:
+    title: "Engineering & Meta-Tooling"
+    skill_count: 4
+    skills:
+      - "prompt-settings-advisor"
+      - "russell-it-documentation"
+      - "russell-mcp-builder"
+      - "russell-skill-creator"
+  output-document-generation:
+    title: "Output & Document Generation"
+    skill_count: 7
+    skills:
+      - "russell-canvas-design"
+      - "russell-doc-coauthoring"
+      - "russell-docx"
+      - "russell-pdf"
+      - "russell-pptx"
+      - "russell-template-builder"
+      - "russell-xlsx"
+  web-immersive-frontend:
+    title: "Web & Immersive Frontend"
+    skill_count: 6
+    skills:
+      - "minimal-immersive-html-builder"
+      - "relief-engine"
+      - "russell-frontend-design"
+      - "russell-project-status-html"
+      - "russell-web-artifacts"
+      - "russell-webapp-testing"
+  aec-field-operations:
+    title: "AEC Field Operations"
+    skill_count: 7
+    skills:
+      - "russell-aec-risk-register"
+      - "russell-daily-report"
+      - "russell-meeting-recap"
+      - "russell-psr-analyzer"
+      - "russell-punch-list"
+      - "russell-rfi-writer"
+      - "russell-submittal-manager"
+provenance:
+  authored_dev_history: "filled only where genuinely known (chat-to-KB pipeline, project-status-html orchestration, prompt-library build report); all other skills carry a maintainer template rather than invented history"
+  adapted_from_anthropic_apache2: ["russell-skill-creator", "russell-frontend-design"]
+  wraps_public_skills: ["russell-docx", "russell-pptx", "russell-xlsx", "russell-pdf"]

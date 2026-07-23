@@ -1,0 +1,27 @@
+# Machine-readable metadata for the 'russell-punch-list' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-punch-list"
+title: "russell-punch-list"
+cluster: "aec-field-operations"
+cluster_title: "AEC Field Operations"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Organize punch lists from Russell walkthrough notes, Plaud recordings, photos, or inspection fragments. Use this skill whenever the user asks to \"build the punch list\", \"organize these walkthrough notes\", \"turn this inspection into punch items\", or provides closeout/walkthrough input meant to become tracked deficiency items. Produces numbered punch items grouped by location and trade with responsible party and status tracking. Do NOT use for daily reports (russell-daily-report) or QC checklists."
+maturity: "Single-file instruction skill"
+triggers:
+  - "build the punch list"
+  - "organize these walkthrough notes"
+  - "turn this inspection into punch items"
+objectives:
+  - "Build numbered punch items from walkthrough notes, recordings, or photos."
+  - "Group items by location and trade with responsible party and status."
+  - "Stay distinct from daily reports and QC checklists."
+pairs_with:
+  - "russell-daily-report"
+  - "russell-submittal-manager"
+governance:
+  - "field ops"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

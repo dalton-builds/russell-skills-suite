@@ -1,0 +1,27 @@
+# Machine-readable metadata for the 'russell-it-documentation' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-it-documentation"
+title: "russell-it-documentation"
+cluster: "engineering-meta-tooling"
+cluster_title: "Engineering & Meta-Tooling"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Document Russell's pipelines, agents, skills, integrations, and IT systems — producing architecture docs, runbooks, data-flow descriptions, and handoff documentation for the RussAI stack, n8n workflows, Copilot Studio builds, and internal systems. Use this skill whenever the user asks to \"document this pipeline\", \"write up how this agent works\", \"create a runbook\", \"produce handoff docs for Nate/IT\", or a built system needs its documentation artifact. Do NOT use for authoring skills themselves (russell-skill-creator) or end-user how-to guides."
+maturity: "Single-file instruction skill"
+triggers:
+  - "document this pipeline"
+  - "write up how this agent works"
+  - "create a runbook"
+  - "produce handoff docs for Nate/IT"
+objectives:
+  - "Produce architecture docs, runbooks, and data-flow descriptions for built systems."
+  - "Write handoff documentation for Nate / IT."
+  - "Stay distinct from skill authoring and end-user how-to guides."
+pairs_with:
+  - "russell-mcp-builder"
+  - "russell-doc-coauthoring"
+governance: []
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

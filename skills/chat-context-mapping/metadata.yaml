@@ -1,0 +1,29 @@
+# Machine-readable metadata for the 'chat-context-mapping' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "chat-context-mapping"
+title: "chat-context-mapping"
+cluster: "chat-to-kb-pipeline"
+cluster_title: "Chat-to-KB Pipeline"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Inventories exported chats, maps categories, relationships, purpose, direction, resolution state, and sensitive-data risk for chat-to-KB workflows."
+maturity: "Pipeline-grade — references, executable scripts, and an eval set"
+triggers:
+  - "inventory these chats"
+  - "map our chat exports"
+  - "assess chats for KB"
+objectives:
+  - "Inventory exported Claude chats and normalize them into a consistent record set."
+  - "Map each chat's category, relationships, purpose, direction, and resolution state."
+  - "Flag sensitive-data / PII risk before any content moves toward a published KB."
+pairs_with:
+  - "category-taxonomy-packaging"
+  - "kb-article-synthesis"
+governance:
+  - "redaction / PII screening"
+supporting_files:
+  references: 8
+  scripts: 3
+  evals: 1
+skill_file: "SKILL.md"

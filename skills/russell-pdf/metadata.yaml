@@ -1,0 +1,27 @@
+# Machine-readable metadata for the 'russell-pdf' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-pdf"
+title: "russell-pdf"
+cluster: "output-document-generation"
+cluster_title: "Output & Document Generation"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Read, extract, create, fill, merge, split, and process PDF files in a Russell Construction context. Use this skill whenever a Russell PDF is involved — extracting text or tables from policies, estimates, SEMrush/SEO reports, submittals, plans, or scanned documents; filling PDF forms; merging or splitting document sets; watermarking; OCR on scanned drawings or field paperwork; or producing a branded PDF deliverable. Triggers on any .pdf mention in Russell work, or requests like \"pull the numbers out of this estimate\", \"combine these into one PDF\", or \"fill out this form\". Do NOT use for Word, Excel, or PowerPoint as the primary output."
+maturity: "Single-file instruction skill"
+triggers:
+  - "pull the numbers out of this estimate"
+  - "combine these into one PDF"
+  - "fill out this form"
+objectives:
+  - "Read, extract, create, fill, merge, split, watermark, and OCR PDFs."
+  - "Pull text and tables from estimates, policies, submittals, and scanned drawings."
+  - "Produce branded PDF deliverables."
+pairs_with:
+  - "russell-brand-guidelines"
+  - "russell-canvas-design"
+governance:
+  - "brand"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

@@ -1,0 +1,27 @@
+# Machine-readable metadata for the 'prompt-settings-advisor' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "prompt-settings-advisor"
+title: "prompt-settings-advisor"
+cluster: "engineering-meta-tooling"
+cluster_title: "Engineering & Meta-Tooling"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Recommend Claude model, effort, and thinking for a prompt; pause for approval, then run the saved prompt when the user says proceed."
+maturity: "Single-file instruction skill"
+triggers:
+  - "what settings for this prompt"
+  - "recommend model and effort"
+  - "how should I run this"
+objectives:
+  - "Recommend Claude model, effort level, and thinking mode for a given prompt."
+  - "Pause for explicit approval before executing."
+  - "Run the saved prompt once the user says proceed."
+pairs_with:
+  - "russell-prompt-library"
+  - "russell-skill-creator"
+governance:
+  - "approval checkpoint"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

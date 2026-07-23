@@ -1,0 +1,31 @@
+# Machine-readable metadata for the 'russell-project-status-html' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-project-status-html"
+title: "russell-project-status-html"
+cluster: "web-immersive-frontend"
+cluster_title: "Web & Immersive Frontend"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Produce a single-project deep status update as a branded, immersive standalone HTML artifact — Dalton's preferred format instead of a Word doc, PDF, or slide. Use whenever the user asks to \"give me an HTML status update\", \"make a project status page\", \"turn this into an HTML brief\", \"update the status page for [project]\", \"prep an HTML leadership snapshot\", or wants a current single-project status synthesized into a polished scroll/card-based web artifact rather than a document. Works whether the input is fresh notes/data or requires pulling together prior Claude conversation history on the project (e.g. \"catch this up and turn it into a status page\" for AskRuss, AskIT, Ops Brief, IT Project Control Center, or any other tracked Russell project). Do NOT use for multi-project KPI rollups (use operations:status-report), recurring weekly/monthly cadence reports, or when the deliverable should be a Word doc, deck, or PDF (use russell-project-brief directly, or russell-docx/pptx/pdf)."
+maturity: "Single-file instruction skill"
+triggers:
+  - "give me an HTML status update"
+  - "make a project status page"
+  - "turn this into an HTML brief"
+  - "update the status page for [project]"
+  - "prep an HTML leadership snapshot"
+  - "catch this up and turn it into a status page"
+objectives:
+  - "Produce a single-project deep status update as an immersive HTML artifact."
+  - "Pull together prior Claude conversation history when the input isn't fresh."
+  - "Deliver a polished scroll/card status page rather than a document."
+pairs_with:
+  - "russell-context-retrieval"
+  - "russell-project-brief"
+  - "minimal-immersive-html-builder"
+governance:
+  - "brand"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

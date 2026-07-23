@@ -1,0 +1,28 @@
+# Machine-readable metadata for the 'relief-engine' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "relief-engine"
+title: "relief-engine"
+cluster: "web-immersive-frontend"
+cluster_title: "Web & Immersive Frontend"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Build complete, award-grade web experiences using the RELIEF design stack — semantic-first pages with carved depth, compositor-native motion, one earned apex moment, and a machine-checked quality gate. Use this skill whenever the user asks for a premium/immersive/cinematic/award-worthy website or landing page, a scroll-driven or scrollytelling experience, a product launch page, a portfolio or brand site with depth and motion, a \"site like the Awwwards winners,\" a scrubbed frame-sequence section, a parallax hero, or asks to apply RELIEF, the relief scale, plate stacks, pocket toys, ambient clocks, or the Flagship Fiction protocol — even if they don't name RELIEF explicitly. Also use it to VALIDATE or gate any existing HTML page against RELIEF's quality standards."
+maturity: "Builder skill — templates plus validation scripts"
+triggers:
+  - "site like the Awwwards winners,"
+objectives:
+  - "Build premium/immersive/cinematic web experiences with the RELIEF stack."
+  - "Apply the relief scale, plate stacks, pocket toys, and ambient clocks intentionally."
+  - "Validate/gate any existing HTML page against RELIEF's machine-checked standards."
+pairs_with:
+  - "minimal-immersive-html-builder"
+  - "russell-frontend-design"
+governance:
+  - "machine-checked quality gate"
+supporting_files:
+  references: 6
+  scripts: 4
+  templates: 4
+  tests: 2
+skill_file: "SKILL.md"

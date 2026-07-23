@@ -1,0 +1,31 @@
+# Machine-readable metadata for the 'russell-red-team-reviewer' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-red-team-reviewer"
+title: "russell-red-team-reviewer"
+cluster: "russai-governance"
+cluster_title: "RussAI Governance"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Run an independent, adversarial red-team review of a RussAI build, skill, agent, pipeline, or system artifact before it can go live — implementing non-negotiable #4 of the Russ AI Agent Stack SOP. Use this skill whenever the user says \"red-team this\", \"review this build independently\", \"try to break this\", \"is this clear for go-live\", or when a build tagged money-grain, safety, or broad-consumption reaches gate A6. The reviewer receives ONLY the design document and the build — never the builder's rationale or a \"tested green\" assurance — and produces a findings report with a clear / not-clear verdict. Do NOT use for SOP checklist compliance (that is russell-russai-sop-preflight) or for general code review."
+maturity: "Single-file instruction skill"
+triggers:
+  - "red-team this"
+  - "review this build independently"
+  - "try to break this"
+  - "is this clear for go-live"
+  - "tested green"
+objectives:
+  - "Run an adversarial red-team review of a build, skill, agent, or pipeline."
+  - "Operate blind to the builder's rationale to stay genuinely independent."
+  - "Emit a findings report with a clear / not-clear go-live verdict."
+pairs_with:
+  - "russell-russai-sop-preflight"
+  - "russell-webapp-testing"
+governance:
+  - "five RussAI non-negotiables"
+  - "gate A6"
+  - "independence enforced"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

@@ -1,0 +1,30 @@
+# Machine-readable metadata for the 'russell-knowledge-base' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-knowledge-base"
+title: "russell-knowledge-base"
+cluster: "living-knowledge-context"
+cluster_title: "Living Knowledge & Context"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Build and maintain a durable, structured working knowledge base inside a Claude Project — a file hierarchy that accumulates real, established knowledge from the project's conversations over time. Use this skill WHENEVER the user asks to \"update the knowledge base\", \"capture what we learned\", \"save this to the project\", \"record this decision\", \"fold this into our docs\", \"what does the KB say about\", or wants conversational developments preserved as persistent project knowledge rather than lost when the chat ends. Also use it proactively at the end of a substantive working session to offer to capture new decisions, architecture, or procedures. Built for Dalton's Russell Construction projects but works for any Claude Project that should retain institutional knowledge across many conversations."
+maturity: "Documented — depth pushed into reference files"
+triggers:
+  - "update the knowledge base"
+  - "capture what we learned"
+  - "save this to the project"
+  - "record this decision"
+  - "fold this into our docs"
+  - "what does the KB say about"
+objectives:
+  - "Maintain a structured KB file hierarchy inside a Claude Project."
+  - "Capture decisions, architecture, and procedures as persistent project knowledge."
+  - "Offer proactively at the end of a working session to fold new knowledge in."
+pairs_with:
+  - "russell-context-retrieval"
+  - "russell-project-brief"
+governance:
+  - "source traceability"
+supporting_files:
+  references: 1
+skill_file: "SKILL.md"

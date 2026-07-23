@@ -1,0 +1,29 @@
+# Machine-readable metadata for the 'russell-mcp-builder' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-mcp-builder"
+title: "russell-mcp-builder"
+cluster: "engineering-meta-tooling"
+cluster_title: "Engineering & Meta-Tooling"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Design and build high-quality MCP (Model Context Protocol) servers that connect Russell Construction's systems and data to Claude — e.g. exposing governed warehouse domains, Procore, SharePoint, or internal APIs to the RussAI agent stack. Use this skill when the user wants to \"build an MCP server\", \"connect [system] to Claude via MCP\", \"expose our data as MCP tools\", or design the tool surface an LLM uses to reach a Russell system. Follows the four-phase MCP build workflow and carries the full RussAI five-non-negotiables, because an MCP server is a production data path. Do NOT use for consuming existing MCP connectors in a chat."
+maturity: "Single-file instruction skill"
+triggers:
+  - "build an MCP server"
+  - "connect [system] to Claude via MCP"
+  - "expose our data as MCP tools"
+objectives:
+  - "Design and build MCP servers connecting Russell systems and data to Claude."
+  - "Define the tool surface an LLM uses to reach a system (Procore, SharePoint, APIs)."
+  - "Follow the four-phase MCP build workflow with the five non-negotiables applied."
+pairs_with:
+  - "russell-it-documentation"
+  - "russell-russai-sop-preflight"
+  - "russell-red-team-reviewer"
+governance:
+  - "five RussAI non-negotiables"
+  - "production data path"
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"

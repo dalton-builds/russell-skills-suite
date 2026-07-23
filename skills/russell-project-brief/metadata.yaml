@@ -1,0 +1,30 @@
+# Machine-readable metadata for the 'russell-project-brief' skill.
+# Snapshot 2026-07-23. Part of the Russell Claude Skills suite.
+id: "russell-project-brief"
+title: "russell-project-brief"
+cluster: "living-knowledge-context"
+cluster_title: "Living Knowledge & Context"
+scope: "user"
+status: "active"
+snapshot_date: "2026-07-23"
+purpose: "Produce or update a living project brief — a structured, leadership-ready status document for a single project or initiative. Use this skill WHENEVER the user asks to \"update the brief for\", \"draft a status summary for\", \"where does a project stand\", \"prep a leadership update on\", \"write a one-pager on\", \"summarize the status of\", or wants a current snapshot of a specific project suitable for a manager, collaborator, or stakeholder. Also use it when the user wants to refresh an existing project document with recent developments. Distinct from a meeting brief (which spans multiple topics) — this is a deep, single-project status artifact. Built for Dalton's Russell Construction projects (AskRuss, AskIT, Ops Brief, migrations, infrastructure work) but works for any project with conversational history."
+maturity: "Single-file instruction skill"
+triggers:
+  - "update the brief for"
+  - "draft a status summary for"
+  - "where does a project stand"
+  - "prep a leadership update on"
+  - "write a one-pager on"
+  - "summarize the status of"
+objectives:
+  - "Produce or update a living, leadership-ready single-project status document."
+  - "Refresh an existing project document with recent developments."
+  - "Stay scoped to one project rather than spanning multiple topics."
+pairs_with:
+  - "russell-context-retrieval"
+  - "russell-project-status-html"
+  - "russell-knowledge-base"
+governance: []
+supporting_files:
+  none: 0
+skill_file: "SKILL.md"
